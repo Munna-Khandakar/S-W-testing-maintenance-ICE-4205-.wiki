@@ -151,6 +151,3 @@ echo '<a href="/static/link" title="Yeah yeah!">Link name</a>';
 ## Indentation
 Code MUST use an indent of 4 spaces, and MUST NOT use tabs for indenting. Exception: if a block of code that would be more readable if things are aligned, use spaces.
 
-
-
-
