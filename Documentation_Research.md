@@ -12,7 +12,7 @@ The next alternative is to use the Qt style and add an exclamation mark (!) afte
  */
 void foo(void);
 ```
-A third alternative is to use a block of at least two C++ comment lines, where each line starts with an additional slash or an exclamation mark:
+A third alternative is to use a block of at least two PHP comment lines, where each line starts with an additional slash or an exclamation mark:
 ``` php
 /// 
 /// ... text ... 
